@@ -821,6 +821,11 @@
       "code": "HQSTATEUSER",
       "name": "Head Quater User",
       "description": "Head Quater User For Haryana"
+    },
+	{
+      "code": "DATA_MIGRATOR",
+      "name": "Data Migration",
+      "description": "Data Migration tool can access"
     }
   ]
 }

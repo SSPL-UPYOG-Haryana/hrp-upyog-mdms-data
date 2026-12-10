@@ -30925,8 +30925,14 @@
       "actioncode": "",
       "tenantId": "hr"
     },
-	  {
+	{
       "rolecode": "SUPERUSER",
+      "actionid": 2929,
+      "actioncode": "",
+      "tenantId": "hr"
+    },
+	{
+      "rolecode": "DATA_MIGRATOR",
       "actionid": 2929,
       "actioncode": "",
       "tenantId": "hr"
@@ -30937,7 +30943,7 @@
     "actioncode": "",
     "tenantId": "hr"
 	  },
-	  {
+	 {
 	    "rolecode": "EMPLOYEE",
 	    "actionid": 1593,
 	    "actioncode": "",
